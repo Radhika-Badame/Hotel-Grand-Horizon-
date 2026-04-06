@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Grand Horizon</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        
+        /* Navigation */
+        nav { background: #2c3e50; padding: 1.2rem; display: flex; justify-content: center; gap: 30px; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #f39c12; }
+
+        /* Contact Header */
+        .contact-header {
+            background: #f4f7f6;
+            padding: 60px 10%;
+            text-align: center;
+        }
+        .contact-header h1 { font-size: 2.5rem; color: #2c3e50; margin-bottom: 10px; }
+        .contact-header p { color: #7f8c8d; font-size: 1.1rem; }
+
+        /* Main Container */
+        .main-container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 50px 10%;
+            gap: 40px;
+        }
+
+        /* Left Side: Contact Info & Form */
+        .contact-details { flex: 1; min-width: 350px; }
+        .info-box { margin-bottom: 30px; }
+        .info-box h3 { color: #2c3e50; margin-bottom: 15px; border-bottom: 2px solid #f39c12; display: inline-block; }
+        .info-box p { color: #555; line-height: 1.6; margin-bottom: 5px; }
+
+        .contact-form { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 1px solid #eee; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: 600; color: #333; }
+        input, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; }
+        textarea { height: 120px; resize: vertical; }
+        .submit-btn { 
+            background: #2c3e50; color: white; border: none; padding: 15px 25px; 
+            border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; transition: 0.3s;
+        }
+        .submit-btn:hover { background: #f39c12; }
+
+        /* Right Side: Map */
+        .map-section { flex: 1; min-width: 350px; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.1); border: 1px solid #ddd; height: 550px; }
+
+        footer { background: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Book Now</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="contact-header">
+        <h1>Get In Touch</h1>
+        <p>We’d love to hear from you. Our team is available 24/7 to assist you.</p>
+    </div>
+
+    <div class="main-container">
+        <div class="contact-details">
+            <div class="info-box">
+                <h3>Our Location</h3>
+                <p><strong>Address:</strong> 123 Luxury Lane, Oceanfront District, Kolhapur, Maharashtra</p>
+                <p><strong>Phone:</strong> +91 83800 66062</p>
+                <p><strong>Email:</strong> reservations@grandhorizon.com</p>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" placeholder="Inquiry about Suites">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="How can we help you?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+
+        <div class="map-section">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3821.5658141443685!2d74.23904571113063!3d16.7049373840003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1006a09073805%3A0x967b89b26af7166f!2sHotel%20Landmark!5e0!3m2!1sen!2sin!4v1741188330752!5m2!1sen!2sin" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Grand Horizon Hotel. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Your Stay</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+        nav { background: #2c3e50; padding: 1rem; display: flex; justify-content: center;gap: 30px;  }
+        nav a { color: white; text-decoration: none; }
+        .container { padding: 50px; display: flex; justify-content: center; }
+        form { background: #f4f4f4; padding: 30px; border-radius: 10px; width: 400px; }
+        input, select { width: 100%; padding: 10px; margin: 10px 0; }
+        button { width: 100%; padding: 10px; background: #e67e22; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Book Now</a>
+        <a href="contact.html">contact</a>
+    </nav>
+    <div class="container">
+        <form>
+            <h2>Reserve Your Room</h2>
+            <label>Name</label><input type="text" required>
+            <label>Check-in</label><input type="date" required>
+            <label>Check-out</label><input type="date" required>
+            <label>Room</label>
+            <select><option>Classic</option><option>Deluxe</option><option>Royal</option></select>
+            <button type="submit">Confirm Booking</button>
+        </form>
+    </div>
+</body>
+</html>
+ 

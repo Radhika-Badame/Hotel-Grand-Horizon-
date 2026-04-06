@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Classic Suite - Grand Horizon</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        .header-img { height: 50vh; background: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200') center/cover; }
+        .content { padding: 50px 15%; }
+        h1 { color: #2c3e50; font-size: 2.5rem; margin-bottom: 10px; }
+        .price-tag { font-size: 1.5rem; color: #2980b9; font-weight: bold; margin-bottom: 30px; }
+        
+        .facility-list { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 30px 0; }
+        .facility-item { background: #f4f4f4; padding: 15px; border-left: 5px solid #2980b9; font-weight: 500; }
+        
+        .btn-group { display: flex; gap: 20px; }
+        .back-btn { background: #7f8c8d; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; }
+        .book-btn { background: #2c3e50; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="header-img"></div>
+    <div class="content">
+        <h1>Classic Suite</h1>
+        <p class="price-tag">$150 Per Night</p>
+        
+        <h3>Room Description</h3>
+        <p>Our Classic Suite is designed for the modern traveler who values efficiency and comfort. With a dedicated workspace and a plush queen-sized bed, it's the ideal sanctuary after a long day of meetings or sightseeing.</p>
+
+        <h3 style="margin-top: 30px;">Essential Facilities</h3>
+        <div class="facility-list">
+            <div class="facility-item">✓ Queen Size Bed</div>
+            <div class="facility-item">✓ Ergonomic Workspace</div>
+            <div class="facility-item">✓ High-Speed Wi-Fi</div>
+            <div class="facility-item">✓ Smart TV</div>
+            <div class="facility-item">✓ Daily Housekeeping</div>
+            <div class="facility-item">✓ En-suite Bathroom</div>
+        </div>
+
+        <div class="btn-group">
+            <a href="rooms.html" class="back-btn">← Back to Rooms</a>
+            <a href="booking.html" class="book-btn">Book This Room</a>
+        </div>
+    </div>
+</body>
+</html>
+
